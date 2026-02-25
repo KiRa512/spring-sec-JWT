@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: SpringSec
+  datasource:
+    url: jdbc:mysql://localhost:3306/users
+    username: kira
+    password: raikiri
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+jwt:
+  secret: katenkyokutsukaramatsushinjuverylongsecretkey123
+  expiration: 3600000
+
